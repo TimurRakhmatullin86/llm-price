@@ -5,8 +5,7 @@
 **Browse all prices: https://timurrakhmatullin86.github.io/llm-price/** · Which models shut down next: [modelbot calendar](https://timurrakhmatullin86.github.io/modelbot/)
 
 [![npm](https://img.shields.io/npm/v/llm-price.svg)](https://www.npmjs.com/package/llm-price)
-[![CI](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/ci.yml/badge.svg)](https://github.com/TimurRakhmatullin86/llm-price/actions)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/ci.yml/badge.svg)](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TimurRakhmatullin86/llm-price/badge)](https://scorecard.dev/viewer/?uri=github.com/TimurRakhmatullin86/llm-price) [![CodeQL](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/codeql.yml/badge.svg)](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/codeql.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Pricing data for OpenAI, Anthropic, Google, AWS Bedrock, Azure, Mistral, Cohere, AI21, Meta, and 50+ more providers. Updated from [LiteLLM](https://github.com/BerriAI/litellm) pricing.
 
@@ -100,3 +99,11 @@ OpenAI, Anthropic, Google (Gemini), AWS Bedrock, Azure, Mistral, Cohere, AI21, M
 ## License
 
 MIT
+
+## Security and trust
+
+- Zero dependencies and no network calls at run time: prices ship as `src/prices.json`.
+- No telemetry.
+- Releases are published to npm from GitHub Actions with [provenance](https://docs.npmjs.com/generating-provenance-statements). Check them with `npm audit signatures`.
+- Workflows use SHA-pinned actions and least-privilege permissions; [OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/TimurRakhmatullin86/llm-price) and CodeQL run on every push.
+- Report a vulnerability: see [SECURITY.md](SECURITY.md).
