@@ -1,6 +1,8 @@
 # llm-price
 
-**LLM cost calculator for 2,700+ models. Offline. Zero dependencies.**
+**LLM cost calculator for 5,000+ models. Offline. Zero dependencies.**
+
+**Browse all prices: https://timurrakhmatullin86.github.io/llm-price/** · Which models shut down next: [modelbot calendar](https://timurrakhmatullin86.github.io/modelbot/)
 
 [![npm](https://img.shields.io/npm/v/llm-price.svg)](https://www.npmjs.com/package/llm-price)
 [![CI](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/ci.yml/badge.svg)](https://github.com/TimurRakhmatullin86/llm-price/actions)
