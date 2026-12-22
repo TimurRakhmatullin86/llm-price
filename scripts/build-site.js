@@ -46,8 +46,8 @@ th{position:sticky;top:0;background:var(--bg);cursor:pointer;user-select:none}td
 <table><thead><tr><th data-k="0">Model</th><th data-k="1">Provider</th><th class="n" data-k="2">Input</th><th class="n" data-k="3">Output</th><th class="n" data-k="4">Cached input</th><th class="n" data-k="6">Your cost</th><th data-k="5">Deprecation</th></tr></thead><tbody id="tb"></tbody></table>
 <p id="more" class="lead"></p>
 <h2>Use it in code</h2>
-<pre>npm install github:TimurRakhmatullin86/llm-price
-const { calculateCost } = require("llm-price");
+<pre>npm install llm-token-prices
+const { calculateCost } = require("llm-token-prices");
 calculateCost("gpt-6-luna", { input: 12000, output: 800 });</pre>
 <p class="lead">Open source: <a href="https://github.com/TimurRakhmatullin86/llm-price">llm-price</a>. Prices from the public LiteLLM table. Retired models in your repo? <a href="https://github.com/TimurRakhmatullin86/modelbot">modelbot</a> finds them.</p>
 <script id="data" type="application/json">${data}</script>

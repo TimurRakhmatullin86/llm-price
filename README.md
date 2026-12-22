@@ -4,7 +4,7 @@
 
 **Browse all prices: https://timurrakhmatullin86.github.io/llm-price/** · Which models shut down next: [modelbot calendar](https://timurrakhmatullin86.github.io/modelbot/)
 
-[![npm](https://img.shields.io/npm/v/llm-price.svg)](https://www.npmjs.com/package/llm-price)
+[![npm](https://img.shields.io/npm/v/llm-token-prices.svg)](https://www.npmjs.com/package/llm-token-prices)
 [![CI](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/ci.yml/badge.svg)](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TimurRakhmatullin86/llm-price/badge)](https://scorecard.dev/viewer/?uri=github.com/TimurRakhmatullin86/llm-price) [![CodeQL](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/codeql.yml/badge.svg)](https://github.com/TimurRakhmatullin86/llm-price/actions/workflows/codeql.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Pricing data for OpenAI, Anthropic, Google, AWS Bedrock, Azure, Mistral, Cohere, AI21, Meta, and 50+ more providers. Updated from [LiteLLM](https://github.com/BerriAI/litellm) pricing.
@@ -12,13 +12,13 @@ Pricing data for OpenAI, Anthropic, Google, AWS Bedrock, Azure, Mistral, Cohere,
 ## Install
 
 ```bash
-npm install llm-price
+npm install llm-token-prices
 ```
 
 ## Quick Start
 
 ```javascript
-const { calculateCost, getPrice, searchModels, compare } = require('llm-price');
+const { calculateCost, getPrice, searchModels, compare } = require('llm-token-prices');
 
 // Calculate cost for a request
 const result = calculateCost('gpt-4o', { input: 1000, output: 500 });
@@ -43,21 +43,21 @@ compare(['gpt-4o', 'claude-sonnet-4-20250514', 'gemini-2.0-flash'], {
 ## CLI
 
 ```bash
-npx llm-price calc gpt-4o --input 1000 --output 500
+npx llm-token-prices calc gpt-4o --input 1000 --output 500
 # Model:   gpt-4o
 # Input:   1000 tokens
 # Output:  500 tokens
 # Cost:    $0.012500
 
-npx llm-price search claude
+npx llm-token-prices search claude
 # Found 295 models
 
-npx llm-price compare gpt-4o,claude-sonnet-4-20250514,gemini-2.0-flash --input 10000 --output 5000
+npx llm-token-prices compare gpt-4o,claude-sonnet-4-20250514,gemini-2.0-flash --input 10000 --output 5000
 # gemini-2.0-flash  $0.003000  cheapest
 # gpt-4o            $0.075000  96% more expensive
 # claude-sonnet     $0.105000  97% more expensive
 
-npx llm-price price gpt-4o
+npx llm-token-prices price gpt-4o
 # Input:   $2.50 / 1M tokens
 # Output:  $10.00 / 1M tokens
 ```
