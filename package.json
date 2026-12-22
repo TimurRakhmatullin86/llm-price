@@ -1,11 +1,12 @@
 {
-  "name": "@timur.rakhmatullin86/llm-price",
+  "name": "llm-token-prices",
   "version": "0.1.0",
   "description": "Calculate LLM API costs for 5,000+ models. Offline pricing database. Zero dependencies.",
   "main": "src/index.js",
   "types": "src/index.d.ts",
   "bin": {
-    "llm-price": "bin/cli.js"
+    "llm-price": "bin/cli.js",
+    "llm-token-prices": "bin/cli.js"
   },
   "files": [
     "src/",
